@@ -222,7 +222,7 @@ export const LoraPlanner: React.FC<LoraPlannerProps> = ({ models, allTargetModul
                 value={optimizer}
                 onChange={(e) => setOptimizer(e.target.value as OptimizerType)}
               >
-                <option value="paged_adamw_8bit">Paged AdamW 8-bit</option>
+                <option value="paged_adamw_8bit">Paged 8-bit AdamW</option>
                 <option value="adamw_fp32">AdamW FP32</option>
               </select>
             </div>

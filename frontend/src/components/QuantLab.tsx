@@ -283,7 +283,7 @@ export const QuantLab: React.FC<QuantLabProps> = ({ models }) => {
                           )}
                         </span>
                         <span className="mono">
-                          SQNR: <strong>{ch.sqnr_db.toFixed(1)} dB</strong> &middot; max|W|={" "}
+                          SQNR: <strong>{ch.sqnr_db.toFixed(1)} dB</strong> &middot; max|W| ={" "}
                           {ch.max_abs_weight.toFixed(3)}
                         </span>
                       </div>

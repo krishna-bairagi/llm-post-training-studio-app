@@ -51,6 +51,7 @@ body {
 
 .mono {
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-ligatures: none;
 }
 
 button,
@@ -228,7 +229,7 @@ select {
 
 .grid-sidebar {
   display: grid;
-  grid-template-columns: minmax(310px, 370px) minmax(0, 1fr);
+  grid-template-columns: minmax(340px, 395px) minmax(0, 1fr);
   gap: 16px;
   align-items: start;
 }
@@ -1389,6 +1390,10 @@ input[type="range"] {
   .kpi-grid-4,
   .kpi-grid-5 {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .kpi-grid-5 .kpi-card:last-child {
+    grid-column: 1 / -1;
   }
 
   .vram-legend-grid {
